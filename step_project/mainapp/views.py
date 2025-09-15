@@ -7,3 +7,12 @@ def index(request):
 
 def contacts(request):
     return render(request, 'contacts.html')
+
+def about(requests):
+    return render(requests, 'about.html')
+
+def product(requests):
+    return render(requests, 'product.html')
+
+def products(requests):
+    return render(requests, 'products.html')
