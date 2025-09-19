@@ -20,7 +20,14 @@ def about(requests):
     return render(requests, 'about.html')
 
 def product(requests):
-    return render(requests, 'product.html')
+    title = 'Product page'
+
+    context = {
+        'title' : title
+    }
+
+
+    return render(requests, 'product.html', context)
 
 def products(requests):
     return render(requests, 'products.html')
