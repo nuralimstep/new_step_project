@@ -6,7 +6,15 @@ def index(request):
 
 
 def contacts(request):
-    return render(request, 'contacts.html')
+    title = 'Contact page'
+
+    context = {
+        'title': title,
+    }
+
+
+
+    return render(request, 'contacts.html', context)
 
 def about(requests):
     return render(requests, 'about.html')
