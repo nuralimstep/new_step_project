@@ -1,9 +1,17 @@
 from django.shortcuts import render
 
 
+#--------------main page controller ----------------
 def index(request):
-    return render(request, 'index.html')
+    title = 'main page'
 
+    context = {
+        'title' : title
+    }
+    return render(request, 'index.html', context)
+
+
+#--------------contact page controller ----------------
 
 def contacts(request):
     title = 'Contact page'
@@ -11,13 +19,19 @@ def contacts(request):
     context = {
         'title': title,
     }
-
-
-
     return render(request, 'contacts.html', context)
 
+#--------------about page controller----------------
+
 def about(requests):
-    return render(requests, 'about.html')
+    title = 'about us'
+
+    context = {
+        'title': title
+    }
+    return render(requests, 'about.html', context)
+
+#--------------a product page controller ----------------
 
 def product(requests):
     title = 'Product page'
@@ -29,5 +43,15 @@ def product(requests):
 
     return render(requests, 'product.html', context)
 
+
+#--------------products page controller ----------------
+
 def products(requests):
-    return render(requests, 'products.html')
+    title = 'products page'
+
+    context = {
+        'title': title
+    }
+    return render(requests, 'products.html', context)
+
+
